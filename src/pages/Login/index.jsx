@@ -43,6 +43,7 @@ const handleSubmit = async (e) => {
     if (usuarioEncontrado) {
       toast.success('Login bem-sucedido!');
       localStorage.setItem('usuarioLogado', JSON.stringify(usuarioEncontrado));
+      localStorage.setItem('userId', usuarioEncontrado.id);
 
       // 🚀 Redirecionamento inteligente
       if (usuarioEncontrado.role === 'admin') {
